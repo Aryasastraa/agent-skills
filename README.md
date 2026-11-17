@@ -5,3 +5,4 @@ Daftar skill dan pedoman coding global. AI Agent wajib mengecek folder yang rele
 ## Daftar Skill Tersedia
 - `CLAUDE.md` — Aturan perilaku umum & standar eksekusi kode (Karpathy rules: *Think Before Coding, Simplicity First, Surgical Changes, Goal-Driven Execution*).
 - `security-audit/` — Standar audit keamanan aplikasi web, autentikasi, validasi input, dan API (`SKILL.md`).
+- `ponytail/` — Metodologi analisis flow kode sebelum eksekusi, validasi trust-boundary, dan pengujian ringkas (`SKILL.md`).
